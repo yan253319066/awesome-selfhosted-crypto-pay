@@ -321,6 +321,7 @@
 | [BTCPay Magento](https://github.com/btcpayserver/magento-plugin) | Magento | BTCPay Server | MIT |
 | [SHKeeper WooCommerce](https://github.com/vsys-host/shkeeper.io) | WooCommerce | SHKeeper | GPL-3.0 |
 | [SHKeeper OpenCart](https://github.com/vsys-host/shkeeper.io) | OpenCart | SHKeeper | GPL-3.0 |
+| [XPayLabs REST API](https://docs.xpaylabs.com/api-reference/overview) | 任意平台 | XPayLabs | MIT |
 
 ---
 
@@ -341,10 +342,12 @@
 
 ### 文章
 
-- [自托管加密支付网关完全指南](https://xpaylabs.com/zh/blog/self-hosted-crypto-payment-gateways-guide)
-- [BTCPay Server vs XPayLabs：选择合适的自托管支付处理器](https://xpaylabs.com/zh/blog/btcpayserver-vs-xpaylabs)
+- [自托管加密支付网关完全指南](https://xpaylabs.com/zh/guides/best-self-hosted-crypto-payment-gateway)
+- [XPayLabs vs BTCPay Server：自托管加密支付网关对比（2026）](https://xpaylabs.com/zh/blog/xpay-labs-vs-btcpayserver)
+- [自托管 vs 托管：加密支付真实成本分析（2026）](https://xpaylabs.com/zh/blog/self-hosted-vs-hosted-cost-analysis)
+- [构建自托管加密支付网关的 10 个工程决策](https://xpaylabs.com/zh/blog/10-engineering-decisions)
 - [如何用 Docker 部署自托管支付网关](https://xpaylabs.com/zh/blog/deploy-self-hosted-payment-gateway-docker)
-- [无需第三方费用即可接受稳定币支付](https://xpaylabs.com/zh/blog/accept-stablecoin-payments-no-fees)
+- [无需第三方费用即可接受稳定币支付](https://xpaylabs.com/zh/guides/how-to-accept-crypto-payments)
 
 ### 对比
 

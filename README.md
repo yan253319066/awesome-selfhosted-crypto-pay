@@ -317,6 +317,7 @@ Plugins that connect self-hosted gateways to popular e-commerce platforms and CM
 | [BTCPay Magento](https://github.com/btcpayserver/magento-plugin) | Magento | BTCPay Server | MIT |
 | [SHKeeper WooCommerce](https://github.com/vsys-host/shkeeper.io) | WooCommerce | SHKeeper | GPL-3.0 |
 | [SHKeeper OpenCart](https://github.com/vsys-host/shkeeper.io) | OpenCart | SHKeeper | GPL-3.0 |
+| [XPayLabs REST API](https://docs.xpaylabs.com/api-reference/overview) | Any platform | XPayLabs | MIT |
 
 ---
 
@@ -337,10 +338,12 @@ Supplementary tools for self-hosted crypto payment operations.
 
 ### Articles
 
-- [Self-Hosted Crypto Payment Gateways: The Complete Guide](https://xpaylabs.com/blog/self-hosted-crypto-payment-gateways-guide)
-- [BTCPay Server vs XPayLabs: Choosing the Right Self-Hosted Payment Processor](https://xpaylabs.com/blog/btcpayserver-vs-xpaylabs)
-- [How to Deploy a Self-Hosted Payment Gateway with Docker](https://xpaylabs.com/blog/deploy-self-hosted-payment-gateway-docker)
-- [Accept Stablecoin Payments Without Third-Party Fees](https://xpaylabs.com/blog/accept-stablecoin-payments-no-fees)
+- [Self-Hosted Crypto Payment Gateways: The Complete Guide](https://xpaylabs.com/guides/best-self-hosted-crypto-payment-gateway)
+- [BTCPay Server vs XPayLabs: Choosing the Right Self-Hosted Payment Gateway](https://xpaylabs.com/blog/xpay-labs-vs-btcpayserver)
+- [Self-Hosted vs Hosted: The Real Cost Analysis (2026)](https://xpaylabs.com/blog/self-hosted-vs-hosted-cost-analysis)
+- [10 Engineering Decisions Behind a Self-Hosted Crypto Payment Gateway](https://xpaylabs.com/blog/10-engineering-decisions)
+- [How to Deploy a Self-Hosted Payment Gateway with Docker](https://xpaylabs.com/blog/self-hosted-crypto-payment-gateway-guide)
+- [Accept Stablecoin Payments Without Third-Party Fees](https://xpaylabs.com/guides/how-to-accept-crypto-payments)
 
 ### Comparisons
 
