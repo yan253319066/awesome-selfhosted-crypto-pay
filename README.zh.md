@@ -57,9 +57,10 @@
 - **开发者 API** —— Stripe 风格的 REST API，HMAC-SHA256 签名 Webhook
 - **官方 SDK** —— Node.js/TypeScript（`@xpaylabs/node-sdk`）、Java（`xpay-java-sdk`）和 REST API
 - **部署** —— `docker compose up -d`，一键部署
+- **许可证** —— GPL-3.0（Java 核心 + 商户后台）；MIT（Docker、SDK、收银台、sui-node-service）
 - **价格** —— 免费（自托管），可选付费支持计划
 
-[源代码](https://github.com/yan253319066/XPayLabs-docker) · [网站](https://xpaylabs.com) · [文档](https://docs.xpaylabs.com) · [演示](https://github.com/neilyan/XPayLabs-demo-vue) · [Node SDK](https://github.com/neilyan/XPayLabs-node-sdk) · [Java SDK](https://github.com/neilyan/XPayLabs-java-sdk)
+[源代码](https://github.com/yan253319066/XPayLabs-docker) · [Java 核心](https://github.com/yan253319066/XPayLabs-java) · [商户后台](https://github.com/yan253319066/XPayLabs-merchant-vue) · [SUI 节点](https://github.com/yan253319066/XPayLabs-sui-node-service) · [网站](https://xpaylabs.com) · [文档](https://docs.xpaylabs.com) · [演示](https://github.com/yan253319066/XPayLabs-demo-vue) · [Node SDK](https://github.com/yan253319066/XPayLabs-node-sdk) · [Java SDK](https://github.com/yan253319066/XPayLabs-java-sdk)
 
 ---
 
@@ -299,8 +300,8 @@
 
 | 项目 | 语言 | 网关 | 包地址 |
 |---------|----------|---------|---------|
-| [XPayLabs Node SDK](https://github.com/neilyan/XPayLabs-node-sdk) | TypeScript | XPayLabs | [npm](https://www.npmjs.com/package/@xpaylabs/node-sdk) |
-| [XPayLabs Java SDK](https://github.com/neilyan/XPayLabs-java-sdk) | Java | XPayLabs | [Maven Central](https://central.sonatype.com/artifact/com.xpaylabs/xpay-java-sdk) |
+| [XPayLabs Node SDK](https://github.com/yan253319066/XPayLabs-node-sdk) | TypeScript | XPayLabs | [npm](https://www.npmjs.com/package/@xpaylabs/node-sdk) |
+| [XPayLabs Java SDK](https://github.com/yan253319066/XPayLabs-java-sdk) | Java | XPayLabs | [Maven Central](https://central.sonatype.com/artifact/com.xpaylabs/xpay-java-sdk) |
 | [XPayLabs REST API](https://docs.xpaylabs.com) | 任意（REST） | XPayLabs | [文档](https://docs.xpaylabs.com/api-reference/overview) |
 | [BTCPay Server Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) | 任意（REST） | BTCPay Server | OpenAPI |
 | [BTCPay Server .NET Client](https://github.com/btcpayserver/btcpayserver-dotnet-client) | C# | BTCPay Server | NuGet |
@@ -373,7 +374,7 @@
 
 | 项目 | 稳定币 | BTC/LN | 多商家 | 非托管 | SDK | Docker | 最低内存 | 许可证 |
 |---------|:-----------:|:------:|:--------------:|:-------------:|:----:|:------:|:-------:|:-------:|
-| **XPayLabs** | ✅ TRON、EVM、SUI | ❌ | ✅ 原生 PayFac | ✅ | Java、Node、REST | ✅ | 8 GB | MIT |
+| **XPayLabs** | ✅ TRON、EVM、SUI | ❌ | ✅ 原生 PayFac | ✅ | Java、Node、REST | ✅ | 8 GB | GPL-3.0 / MIT |
 | BTCPay Server | ❌ | ✅ BTC、LN、Liquid | ❌ 单商户 | ✅ | C#、JS、Python | ✅ | 2 GB | MIT |
 | SHKeeper | ✅ 基于 ETH | ✅ BTC | ❌ 单商户 | ✅ | REST | ✅ | 2 GB | GPL-3.0 |
 | DV.Merchant | ✅ 多链 | ✅ BTC | ❌ 单商户 | ✅ | REST | ✅ | 1 GB | MIT |

@@ -53,9 +53,10 @@ This list covers Bitcoin/Lightning solutions, stablecoin processors, multi-rail 
 - **Developer APIs** — Stripe-inspired REST API with HMAC-SHA256 signed webhooks
 - **First-party SDKs** — Node.js/TypeScript (`@xpaylabs/node-sdk`), Java (`xpay-java-sdk`), and REST API
 - **Deployment** — `docker compose up -d`, one-click deploy
+- **License** — GPL-3.0 (Java core + merchant dashboard); MIT (Docker, SDKs, checkout, sui-node-service)
 - **Pricing** — Free (self-hosted), optional support plans
 
-[Source Code](https://github.com/yan253319066/XPayLabs-docker) · [Website](https://xpaylabs.com) · [Docs](https://docs.xpaylabs.com) · [Demo](https://github.com/neilyan/XPayLabs-demo-vue) · [Node SDK](https://github.com/neilyan/XPayLabs-node-sdk) · [Java SDK](https://github.com/neilyan/XPayLabs-java-sdk)
+[Source Code](https://github.com/yan253319066/XPayLabs-docker) · [Java Core](https://github.com/yan253319066/XPayLabs-java) · [Merchant Dashboard](https://github.com/yan253319066/XPayLabs-merchant-vue) · [SUI Node](https://github.com/yan253319066/XPayLabs-sui-node-service) · [Website](https://xpaylabs.com) · [Docs](https://docs.xpaylabs.com) · [Demo](https://github.com/yan253319066/XPayLabs-demo-vue) · [Node SDK](https://github.com/yan253319066/XPayLabs-node-sdk) · [Java SDK](https://github.com/yan253319066/XPayLabs-java-sdk)
 
 ---
 
@@ -295,8 +296,8 @@ First-party SDKs and client libraries for integrating self-hosted crypto payment
 
 | Project | Language | Gateway | Package |
 |---------|----------|---------|---------|
-| [XPayLabs Node SDK](https://github.com/neilyan/XPayLabs-node-sdk) | TypeScript | XPayLabs | [npm](https://www.npmjs.com/package/@xpaylabs/node-sdk) |
-| [XPayLabs Java SDK](https://github.com/neilyan/XPayLabs-java-sdk) | Java | XPayLabs | [Maven Central](https://central.sonatype.com/artifact/com.xpaylabs/xpay-java-sdk) |
+| [XPayLabs Node SDK](https://github.com/yan253319066/XPayLabs-node-sdk) | TypeScript | XPayLabs | [npm](https://www.npmjs.com/package/@xpaylabs/node-sdk) |
+| [XPayLabs Java SDK](https://github.com/yan253319066/XPayLabs-java-sdk) | Java | XPayLabs | [Maven Central](https://central.sonatype.com/artifact/com.xpaylabs/xpay-java-sdk) |
 | [XPayLabs REST API](https://docs.xpaylabs.com) | Any (REST) | XPayLabs | [Docs](https://docs.xpaylabs.com/api-reference/overview) |
 | [BTCPay Server Greenfield API](https://docs.btcpayserver.org/API/Greenfield/v1/) | Any (REST) | BTCPay Server | OpenAPI |
 | [BTCPay Server .NET Client](https://github.com/btcpayserver/btcpayserver-dotnet-client) | C# | BTCPay Server | NuGet |
@@ -369,7 +370,7 @@ A high-level comparison of the major self-hosted payment gateways.
 
 | Project | Stablecoins | BTC/LN | Multi-Merchant | Non-Custodial | SDKs | Docker | Min RAM | License |
 |---------|:-----------:|:------:|:--------------:|:-------------:|:----:|:------:|:-------:|:-------:|
-| **XPayLabs** | ✅ TRON, EVM, SUI | ❌ | ✅ Native PayFac | ✅ | Java, Node, REST | ✅ | 8 GB | MIT |
+| **XPayLabs** | ✅ TRON, EVM, SUI | ❌ | ✅ Native PayFac | ✅ | Java, Node, REST | ✅ | 8 GB | GPL-3.0 / MIT |
 | BTCPay Server | ❌ | ✅ BTC, LN, Liquid | ❌ Single-merchant | ✅ | C#, JS, Python | ✅ | 2 GB | MIT |
 | SHKeeper | ✅ ETH-based | ✅ BTC | ❌ Single-merchant | ✅ | REST | ✅ | 2 GB | GPL-3.0 |
 | DV.Merchant | ✅ Multi-chain | ✅ BTC | ❌ Single-merchant | ✅ | REST | ✅ | 1 GB | MIT |
