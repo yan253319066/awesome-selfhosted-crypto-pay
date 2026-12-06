@@ -251,6 +251,21 @@ A self-hostable payment operating system that handles Bitcoin, Lightning, Cash A
 
 [Source Code](https://github.com/MEF-works/payment-kernel)
 
+### USDT Pay Button
+
+[![GitHub stars](https://img.shields.io/github/stars/nimaai1528/usdt-pay-button?style=flat-square)](https://gh.baival.xx.kg/nimaai1528/usdt-pay-button)
+
+Lightweight, MIT-licensed USDT (TRC20) checkout for selling a single digital file. A serverless function verifies the submitted transaction on-chain through public Tron APIs (confirmation, USDT contract, recipient, amount, age). No API keys, database or gateway account.
+
+- **Fees:** 0%
+- **Custody:** Non-custodial
+- **Focus:** Single-product USDT (TRC20) checkout
+- **Deployment:** Netlify (free tier) or Netlify CLI
+- **Stack:** JavaScript, Node.js serverless functions
+- **License:** MIT
+
+[Source Code](https://gh.baival.xx.kg/nimaai1528/usdt-pay-button)
+
 ---
 
 ## Bitcoin & Lightning Network
@@ -276,6 +291,7 @@ Solutions with first-class support for USDT, USDC, and other stablecoins.
 | **ZeroPay** | EVM chains | USDT, USDC | Non-custodial | 0% |
 | **BTPay** | Ethereum, Arbitrum, Base, Polygon, Optimism, Avalanche, TRON, Solana | USDC, USDT, DAI, PYUSD | Non-custodial | 0% |
 | **CryptoPayServer** | Multiple chains | USDT, USDC | Non-custodial | 0% |
+| **USDT Pay Button** | TRON | USDT | Non-custodial | 0% |
 
 ---
 
