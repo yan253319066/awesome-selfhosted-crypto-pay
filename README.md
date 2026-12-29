@@ -253,6 +253,23 @@ A self-hostable payment operating system that handles Bitcoin, Lightning, Cash A
 
 ---
 
+### Critorino
+
+[![GitHub stars](https://img.shields.io/github/stars/critorino/critorino?style=flat-square)](https://github.com/critorino/critorino)
+
+Payment links, an embeddable checkout and a wallet console. The order travels inside the link and the customer's own browser confirms the payment, so the server needs no database and never holds a key.
+
+- **Fees:** 0% on direct crypto payments. Card payments and coin conversions are optional, run through Critorino's hosted service, and have a fee
+- **Custody:** Non-custodial
+- **Focus:** Payment links in USDC, USDT, BTC, ETH, BNB and SOL
+- **Deployment:** One program for Windows and Linux, or static files on Cloudflare
+- **Stack:** Rust, TypeScript
+- **License:** MIT
+
+[Source Code](https://github.com/critorino/critorino) · [Website](https://critorino.com) · [Docs](https://critorino.com/docs)
+
+---
+
 ## Bitcoin & Lightning Network
 
 Solutions focused specifically on Bitcoin and Lightning Network payment processing.
@@ -276,6 +293,7 @@ Solutions with first-class support for USDT, USDC, and other stablecoins.
 | **ZeroPay** | EVM chains | USDT, USDC | Non-custodial | 0% |
 | **BTPay** | Ethereum, Arbitrum, Base, Polygon, Optimism, Avalanche, TRON, Solana | USDC, USDT, DAI, PYUSD | Non-custodial | 0% |
 | **CryptoPayServer** | Multiple chains | USDT, USDC | Non-custodial | 0% |
+| **Critorino** | Ethereum, BNB Smart Chain, Polygon, Base, Arbitrum, TRON, Solana | USDC, USDT | Non-custodial | 0% on direct crypto |
 
 ---
 
